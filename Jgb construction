@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JGB Construction | Concrete • Sidewalks • Driveways</title>
+  <meta name="description" content="Concrete, sidewalks, driveways, curbs, and flatwork. Free estimates. Quality work, on time." />
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --card:#111a2b;
+      --text:#e9eefc;
+      --muted:#a9b4d0;
+      --accent:#5eead4;
+      --accent2:#60a5fa;
+      --border:rgba(255,255,255,.08);
+      --shadow: 0 12px 28px rgba(0,0,0,.35);
+      --radius:16px;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 15% 5%, rgba(96,165,250,.25), transparent 60%),
+        radial-gradient(900px 500px at 85% 0%, rgba(94,234,212,.18), transparent 55%),
+        var(--bg);
+      line-height:1.5;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
+    header{
+      position:sticky; top:0;
+      backdrop-filter: blur(10px);
+      background: rgba(11,15,23,.65);
+      border-bottom:1px solid var(--border);
+      z-index:10;
+    }
+    .topbar{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .brand{display:flex; gap:10px; align-items:center}
+    .logo{
+      width:42px; height:42px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent2), var(--accent));
+      box-shadow: var(--shadow);
+    }
+    .brand b{letter-spacing:.4px}
+    nav{display:flex; gap:14px; align-items:center; flex-wrap:wrap}
+    nav a{color:var(--muted); font-size:14px; padding:8px 10px; border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,.06); color:var(--text)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:10px 14px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent2), var(--accent));
+      color:#06101a; font-weight:700;
+      box-shadow: 0 10px 22px rgba(96,165,250,.25);
+      border:none;
+    }
+    .btn.secondary{
+      background:transparent;
+      border:1px solid var(--border);
+      color:var(--text);
+      box-shadow:none;
+    }
+    .hero{padding:56px 0 18px}
+    .grid{display:grid; gap:18px}
+    .heroGrid{grid-template-columns: 1.15fr .85fr}
+    @media (max-width: 920px){ .heroGrid{grid-template-columns:1fr} }
+    h1{font-size:44px; line-height:1.08; margin:0 0 10px}
+    @media (max-width:520px){ h1{font-size:36px} }
+    p.lead{color:var(--muted); font-size:16px; margin:0 0 18px}
+    .pillRow{display:flex; gap:10px; flex-wrap:wrap; margin:18px 0 0}
+    .pill{
+      font-size:13px; color:var(--muted);
+      padding:8px 10px; border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .card{
+      background: rgba(17,26,43,.82);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      padding:18px;
+      box-shadow: var(--shadow);
+    }
+    .stats{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+    @media (max-width:520px){ .stats{grid-template-columns:1fr} }
+    .stat b{display:block; font-size:20px}
+    .stat span{color:var(--muted); font-size:13px}
+    section{padding:34px 0}
+    h2{margin:0 0 12px; font-size:26px}
+    .muted{color:var(--muted)}
+    .services{grid-template-columns: repeat(3, 1fr)}
+    @media (max-width:920px){ .services{grid-template-columns:1fr} }
+    .service h3{margin:0 0 6px}
+    .service p{margin:0; color:var(--muted); font-size:14px}
+    .kicker{display:inline-block; font-size:12px; letter-spacing:.18em; color:rgba(94,234,212,.95); margin-bottom:10px}
+    .gallery{grid-template-columns:repeat(4,1fr)}
+    @media (max-width:920px){ .gallery{grid-template-columns:repeat(2,1fr)} }
+    .ph{
+      aspect-ratio: 4/3;
+      border-radius:14px;
+      border:1px dashed rgba(255,255,255,.18);
+      background: rgba(255,255,255,.04);
+      display:flex; align-items:center; justify-content:center;
+      color:rgba(233,238,252,.65);
+      font-size:13px;
+    }
+    .reviews{grid-template-columns:repeat(3,1fr)}
+    @media (max-width:920px){ .reviews{grid-template-columns:1fr} }
+    blockquote{margin:0}
+    blockquote p{margin:0 0 10px; color:var(--text)}
+    blockquote footer{color:var(--muted); font-size:13px}
+    form{display:grid; gap:12px}
+    input, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:12px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--text);
+      outline:none;
+    }
+    textarea{min-height:120px; resize:vertical}
+    .two{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    @media (max-width:720px){ .two{grid-template-columns:1fr} }
+    .footer{padding:22px 0 44px; border-top:1px solid var(--border); color:var(--muted); font-size:13px}
+    .smallLinks{display:flex; gap:12px; flex-wrap:wrap; margin-top:10px}
+    .smallLinks a{color:var(--muted)}
+    .smallLinks a:hover{color:var(--text)}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <b>JGB Construction</b><br />
+          <span class="muted" style="font-size:12px;">Concrete • Flatwork • Site Work</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#work">Our Work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="tel:+1-000-000-0000">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap grid heroGrid">
+        <div>
+          <span class="kicker">LICENSED • INSURED • FREE ESTIMATES</span>
+          <h1>Concrete work done right — clean, strong, on schedule.</h1>
+          <p class="lead">
+            We handle driveways, sidewalks, curbs, pads, and commercial flatwork. Clear communication, quality finish, and dependable crews.
+          </p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="btn" href="#contact">Get a Free Estimate</a>
+            <a class="btn secondary" href="#work">See Recent Work</a>
+          </div>
+
+          <div class="pillRow">
+            <div class="pill">Driveways</div>
+            <div class="pill">Sidewalks</div>
+            <div class="pill">Curbs</div>
+            <div class="pill">House Pads</div>
+            <div class="pill">Commercial Flatwork</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="margin-top:0;">Fast quote request</h2>
+          <p class="muted" style="margin-top:0;">
+            Text us photos + address and we’ll get you a ballpark quickly.
+          </p>
+          <div class="stats">
+            <div class="card stat" style="padding:14px;">
+              <b>24–48 hrs</b><span>Typical estimate</span>
+            </div>
+            <div class="card stat" style="padding:14px;">
+              <b>Clean forms</b><span>Straight lines</span>
+            </div>
+            <div class="card stat" style="padding:14px;">
+              <b>Solid finish</b><span>Quality control</span>
+            </div>
+          </div>
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn" href="sms:+1-000-000-0000&body=Hi%20JGB%20Construction%20—%20I%20want%20a%20quote.%20Address:%20%0APhotos:%20%0ADetails:%20">Text for Quote</a>
+            <a class="btn secondary" href="mailto:your@email.com?subject=Quote%20Request%20-%20JGB%20Construction&body=Hi%20JGB%20Construction,%0A%0AAddress:%20%0AJob%20details:%20%0APhotos/links:%20%0A%0AThanks!">Email</a>
+          </div>
+          <p class="muted" style="font-size:12px; margin-bottom:0; margin-top:12px;">
+            Replace phone/email with your real contact info.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>Services</h2>
+        <p class="muted">Residential and commercial concrete work. Ask about scheduling and turnaround times.</p>
+
+        <div class="grid services">
+          <div class="card service">
+            <h3>Driveways & Extensions</h3>
+            <p>New pours, tear-out & replace, widening, broom finish or smooth finish.</p>
+          </div>
+          <div class="card service">
+            <h3>Sidewalks & Walkways</h3>
+            <p>Neighborhood sidewalks, repairs, ADA ramps, clean joints and alignment.</p>
+          </div>
+          <div class="card service">
+            <h3>Curbs & Parking Lots</h3>
+            <p>Fire-lane curbs, wheel stops, approach work, commercial curb + gutter.</p>
+          </div>
+          <div class="card service">
+            <h3>House Pads & Slabs</h3>
+            <p>Forms, base prep, vapor barrier, reinforcement, clean edges and finish.</p>
+          </div>
+          <div class="card service">
+            <h3>Site Prep & Base</h3>
+            <p>Grading, fill, compaction, rebar / wire mesh, drainage coordination.</p>
+          </div>
+          <div class="card service">
+            <h3>Demo & Haul-Off</h3>
+            <p>Remove existing concrete, haul-off, re-pour with proper subgrade.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <h2>Our Work</h2>
+        <p class="muted">Swap these placeholders with your real project photos (driveways, sidewalks, curbs, slabs).</p>
+
+        <div class="grid gallery">
+          <div class="ph">Add photo 1</div>
+          <div class="ph">Add photo 2</div>
+          <div class="ph">Add photo 3</div>
+          <div class="ph">Add photo 4</div>
+          <div class="ph">Add photo 5</div>
+          <div class="ph">Add photo 6</div>
+          <div class="ph">Add photo 7</div>
+          <div class="ph">Add photo 8</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="wrap">
+        <h2>Customer Reviews</h2>
+        <div class="grid reviews">
+          <div class="card">
+            <blockquote>
+              <p>“Good communication, showed up on time, and the finish came out clean. Would hire again.”</p>
+              <footer>— Customer Name, City</footer>
+            </blockquote>
+          </div>
+          <div class="card">
+            <blockquote>
+              <p>“They handled the demo and re-pour fast and kept the site tidy.”</p>
+              <footer>— Customer Name, City</footer>
+            </blockquote>
+          </div>
+          <div class="card">
+            <blockquote>
+              <p>“Straight forms, solid work. Estimate was clear and matched the final invoice.”</p>
+              <footer>— Customer Name, City</footer>
+            </blockquote>
+          </div>
+        </div>
+        <p class="muted" style="font-size:13px;">Tip: Add real Google reviews once you have them.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap grid" style="grid-template-columns:1fr 1fr;">
+        <div class="card">
+          <h2 style="margin-top:0;">Contact</h2>
+          <p class="muted" style="margin-top:0;">Tell us what you need and where the job is located.</p>
+
+          <!-- This form uses "mailto" (no backend). For a real form, use Formspree / Netlify Forms / your hosting form tool. -->
+          <form action="mailto:jgbconstruction3@gmail.com" method="post" enctype="text/plain">
+            <div class="two">
+              <input name="name" placeholder="Your name" required />
+              <input name="phone" placeholder="Phone number" />
+            </div>
+            <input name="address" placeholder="Job address / city" required />
+            <textarea name="details" placeholder="What do you need? (driveway, sidewalk, curb, slab) + approx size + timeline"></textarea>
+            <button class="btn" type="submit">Send Request</button>
+            <p class="muted" style="font-size:12px; margin:0;">
+              Update email/phone above. Want a real quote form? I can set it up.
+            </p>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2 style="margin-top:0;">Business Info</h2>
+          <p class="muted" style="margin-top:0;">
+            <b>Phone:</b> <a href="tel:+1-000-000-0000">+1 (936)-330-5514</a><br />
+            <b>Email:</b> <a href="mailto:your@email.com">your@email.com</a><br />
+            <b>Service area:</b> Your city + surrounding areas<br />
+            <b>Hours:</b> Mon–Sat, 7am–6pm
+          </p>
+
+          <div class="card" style="padding:14px;">
+            <b>What to send for a fast estimate</b>
+            <ul class="muted" style="margin:10px 0 0; padding-left:18px;">
+              <li>Address</li>
+              <li>2–4 photos of the area</li>
+              <li>Approx. size (or tell me and I’ll help you calculate)</li>
+              <li>Timeline</li>
+            </ul>
+          </div>
+
+          <div class="smallLinks">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Google Business Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap footer">
+      © <span id="yr"></span> JGB Construction. All rights reserved.
+      <div class="smallLinks">
+        <a href="#services">Services</a>
+        <a href="#work">Our Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
